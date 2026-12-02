@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b12">
+<title>FF BATTLE ZONE | Torneo Free Fire</title>
+<style>
+:root{--bg:#090b12;--panel:#121725;--panel2:#1a2233;--orange:#ff3b18;--gold:#ffb21c;--text:#f5f7fb;--muted:#aab3c5;--line:#293348}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#4b1010 0%,transparent 45%),var(--bg);color:var(--text);font-family:Impact, 'Arial Narrow', Arial, sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff14}
+.logo{font-weight:1000;letter-spacing:1px;font-size:20px}.logo span{color:var(--orange)}
+.links{display:flex;gap:25px;color:var(--muted);font-size:14px}.links a:hover{color:var(--gold)}
+.btn{display:inline-block;background:linear-gradient(110deg,var(--orange),#ff9b28);color:#160d08;padding:14px 21px;border-radius:3px;font-weight:900;border:0;cursor:pointer;box-shadow:0 0 0 1px #ff3b18aa,0 8px 28px #ff2a183d;text-transform:uppercase;letter-spacing:1px}
+.hero{position:relative;overflow:hidden;padding:95px 0 85px;background:radial-gradient(ellipse at 78% 35%,#a83e1e55,transparent 40%),linear-gradient(115deg,#07080d,#1a0b0d 55%,#3a0d08)}
+.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #ff8a3b33;border-radius:0;right:-90px;top:25px;box-shadow:0 0 0 45px #ff8a3b08,0 0 0 90px #ff8a3b06}
+.kicker{color:var(--orange);font-size:12px;font-weight:900;letter-spacing:3px;text-transform:uppercase}
+h1{font-size:clamp(42px,7vw,76px);line-height:.98;margin:18px 0;max-width:700px;text-transform:uppercase;font-weight:1000;letter-spacing:-1px;text-shadow:4px 4px 0 #a51d12, 0 0 28px #ff3b1840}
+h1 span{color:var(--orange)}.hero p{color:var(--muted);font-size:17px;line-height:1.7;max-width:550px}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}.ghost{border:1px solid #ffffff35;padding:13px 20px;border-radius:3px;font-weight:800}
+.stats{display:flex;gap:35px;margin-top:48px;flex-wrap:wrap}.stat strong{display:block;font-size:25px}.stat small{color:var(--muted)}
+section{padding:75px 0}.section-head{text-align:center;margin-bottom:35px}.section-head h2{font-size:34px;margin:10px 0}.section-head p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(145deg,#171923,#0d1018);border:1px solid #542321;padding:25px;border-radius:5px;box-shadow:inset 3px 0 0 #e3321a}.card .emoji{font-size:30px}.card h3{margin:15px 0 8px}.card p{color:var(--muted);line-height:1.6;margin:0}.prize{font-size:28px;color:var(--gold);font-weight:1000;margin:12px 0}
+.dark{background:#0d111b}.two{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:start}
+.info-list{display:grid;gap:12px}.info{background:var(--panel);padding:17px;border-radius:4px;border:1px solid var(--line)}.info b{display:block;margin-bottom:5px}.info span{color:var(--muted);font-size:14px}
+form{display:grid;gap:13px}.field label{display:block;font-size:13px;color:var(--muted);margin-bottom:7px}.field input,.field select,.field textarea{width:100%;padding:14px;border:1px solid var(--line);background:#0c111b;color:white;border-radius:3px;font:inherit}.field input:focus,.field select:focus{outline:1px solid var(--orange)}
+.notice{font-size:12px;color:var(--muted);line-height:1.5}.rules{padding-left:20px;color:var(--muted);line-height:1.9}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:750px){.links{display:none}.hero{padding:70px 0}.cards,.two{grid-template-columns:1fr}.stats{gap:22px}section{padding:55px 0}}
+</style>
+</head>
+<body>
+<header class="wrap"><nav>
+ <a class="logo" href="#">FF <span>BATTLE</span> ZONE</a>
+ <div class="links"><a href="#premios">Premios</a><a href="#puntajes">Puntajes</a><a href="#inscripcion">Inscripción</a></div>
+ <a class="btn" href="#inscripcion">INSCRIBIRME</a>
+</nav></header>
+<main>
+<section class="hero"><div class="wrap">
+ <div class="kicker">☠ ZONA DE COMBATE · SOLO</div>
+ <h1>Demuestra<br>que eres <span>el mejor</span></h1>
+ <p>Entra en solitario, demuestra tu habilidad y lucha por la victoria. ¡Inscríbete al torneo y demuestra quién domina el campo de batalla!</p>
+ <div class="actions"><a class="btn" href="#inscripcion">🔥 REGISTRAR MI EQUIPO</a><a class="ghost" href="#detalles">VER INFORMACIÓN</a></div>
+ <div class="stats"><div class="stat"><strong>1</strong><small>Jugador por participante</small></div><div class="stat"><strong>BR</strong><small>Modo de juego</small></div><div class="stat"><strong>100%</strong><small>Competencia</small></div></div>
+</div></section>
+<section id="premios"><div class="wrap">
+ <div class="section-head"><div class="kicker">La gloria te espera</div><h2>Premios del torneo</h2><p>¡Cuatro puestos reciben diamantes!</p></div>
+ <div class="cards">
+  <article class="card"><div class="emoji">🥇</div><h3>Primer lugar</h3><div class="prize">1000 💎</div><p>Diamantes para el campeón.</p></article>
+  <article class="card"><div class="emoji">🥈</div><h3>Segundo lugar</h3><div class="prize">500 💎</div><p>Diamantes para el segundo puesto.</p></article>
+  <article class="card"><div class="emoji">🥉</div><h3>Tercer lugar</h3><div class="prize">300 💎</div><p>Diamantes para el tercer puesto.</p></article>
+  <article class="card"><div class="emoji">🏅</div><h3>Cuarto lugar</h3><div class="prize">100 💎</div><p>Diamantes para el cuarto puesto.</p></article>
+ </div>
+</div></section>
+<section class="dark" id="detalles"><div class="wrap">
+ <div class="section-head"><div class="kicker">Todo preparado</div><h2>Detalles de la competencia</h2><p>Consulta la información antes de registrar a tu escuadra.</p></div>
+ <div class="cards">
+  <article class="card"><div class="emoji">📅</div><h3>Fecha</h3><p>Por anunciar · Actualiza aquí el día del torneo.</p></article>
+  <article class="card"><div class="emoji">🕒</div><h3>Hora</h3><p>Por anunciar · Añade la hora y zona horaria.</p></article>
+  <article class="card"><div class="emoji">🎮</div><h3>Modalidad</h3><p>Individual · Battle Royale · Modo Solo.</p></article>
+ </div>
+</div></section>
+
+<section id="puntajes" class="dark"><div class="wrap">
+ <div class="section-head"><div class="kicker">Clasificación en vivo</div><h2>Tabla de puntajes</h2><p>Revisa las kills conseguidas, puntos por posición y puntaje total de cada jugador.</p></div>
+ <div class="card" style="overflow-x:auto">
+  <table style="width:100%;border-collapse:collapse;text-align:left;min-width:420px">
+   <thead><tr style="color:var(--gold);border-bottom:1px solid var(--line)"><th style="padding:13px">#</th><th>Jugador</th><th>UID</th><th>Kills</th><th>Puntos</th></tr></thead>
+   <tbody id="scoreRows"><tr><td colspan="5" style="padding:18px;color:var(--muted);text-align:center">Aún no hay puntajes publicados.</td></tr></tbody>
+  </table>
+ </div>
+</div></section>
+<section id="organizador" style="display:none"><div class="wrap">
+ <div class="section-head"><div class="kicker">Zona privada</div><h2>Panel del organizador</h2><p>Administra puntajes y personaliza la información visible del torneo.</p></div>
+ <div class="card" id="adminLogin">
+  <form id="loginForm"><div class="field"><label for="adminPassword">Contraseña del organizador</label><input id="adminPassword" type="password" required placeholder="Contraseña"></div><button class="btn" type="submit">ENTRAR AL PANEL</button><p class="notice">Contraseña de acceso: <b>2008</b>. Puedes cambiarla desde el panel. Esta protección local no sustituye un inicio de sesión seguro en un servidor.</p><div id="loginMessage" class="notice"></div></form>
+ </div>
+ <div id="adminArea" style="display:none">
+  <div class="two">
+   <div class="card"><h3>🎯 Registrar resultado de partida</h3><form id="scoreForm">
+    <div class="field"><label for="adminPlayer">Nick del jugador</label><input id="adminPlayer" required placeholder="Nick en Free Fire"></div>
+    <div class="field"><label for="adminUid">UID</label><input id="adminUid" required placeholder="UID del jugador"></div>
+    <div class="field"><label for="adminKills">Kills de esta partida</label><input id="adminKills" type="number" min="0" value="0" required></div>
+    <p class="notice">Cada kill suma automáticamente 2 puntos. La posición se calcula sola ordenando a los jugadores por puntaje total.</p>
+    <button class="btn" type="submit">GUARDAR RESULTADO</button><button class="ghost" type="button" id="clearScores" style="background:transparent;color:var(--text)">BORRAR TABLA</button>
+    <div id="adminMessage" class="notice" aria-live="polite"></div>
+   </form></div>
+   <div class="card"><h3>⚙️ Sistema de puntuación</h3>
+    <div class="prize">2 PTS / KILL</div>
+    <p class="notice">Cada eliminación vale 2 puntos. La tabla ordena automáticamente a los jugadores desde el mayor puntaje hasta el menor y asigna sus posiciones.</p>
+   <hr style="border-color:var(--line);margin:22px 0">
+   <h3>🔐 Cambiar contraseña</h3><form id="passwordForm"><div class="field"><label for="newPassword">Nueva contraseña</label><input id="newPassword" type="password" minlength="4" required placeholder="Mínimo 4 caracteres"></div><button class="ghost" type="submit" style="background:transparent;color:var(--text)">CAMBIAR CONTRASEÑA</button><div id="passwordMessage" class="notice"></div></form></div>
+  </div>
+  <div class="card" style="margin-top:18px"><h3>📝 Editar contenido de la página</h3><form id="siteSettings" class="two">
+   <div class="field"><label for="setName">Nombre del torneo</label><input id="setName" value="FF BATTLE ZONE"></div>
+   <div class="field"><label for="setHero">Título principal</label><input id="setHero" value="SOBREVIVE. ELIMINA. DOMINA."></div>
+   <div class="field"><label for="setDesc">Descripción principal</label><input id="setDesc" value="Entra en solitario, demuestra tu habilidad y lucha por la victoria."></div>
+   <div class="field"><label for="setDate">Fecha del torneo</label><input id="setDate" placeholder="Ej. 20 de diciembre de 2026"></div>
+   <div class="field"><label for="setTime">Hora del torneo</label><input id="setTime" placeholder="Ej. 7:00 p. m. (Perú)"></div>
+   <div class="field"><label for="setPrize1">Premio primer lugar</label><input id="setPrize1" value="1000 diamantes"></div>
+   <div class="field"><label for="setPrize2">Premio segundo lugar</label><input id="setPrize2" value="500 diamantes"></div>
+   <div class="field"><label for="setPrize3">Premio tercer lugar</label><input id="setPrize3" value="300 diamantes"></div>
+   <div class="field"><label for="setPrize4">Premio cuarto lugar</label><input id="setPrize4" value="100 diamantes"></div>
+   <div class="field"><label for="setPhone">WhatsApp del organizador (con código de país)</label><input id="setPhone" placeholder="519XXXXXXXX"></div>
+   <div class="field"><label for="setRules">Reglas (una por línea)</label><textarea id="setRules" rows="4">Cada participante debe registrarse con su propio UID.
+Prohibido usar hacks, scripts o cualquier trampa.
+Se debe respetar el horario establecido.
+Las decisiones de los organizadores se comunicarán por el canal oficial.</textarea></div>
+   <div style="grid-column:1/-1"><button class="btn" type="submit">GUARDAR CAMBIOS DE LA WEB</button><div id="siteMessage" class="notice"></div></div>
+  </form></div>
+  <p class="notice" style="margin-top:14px">Los cambios se guardan en este navegador. Para que todos los visitantes vean los cambios desde cualquier celular o computadora, y para tener una contraseña realmente privada, hay que publicar la web con una base de datos y autenticación de administrador.</p>
+ </div>
+</div></section>
+<section id="reglas"><div class="wrap two">
+ <div><div class="kicker">Juego limpio</div><h2>Reglas básicas</h2><p style="color:var(--muted);line-height:1.7">Todos los participantes deben respetar las indicaciones de los organizadores.</p>
+ <ol class="rules"><li> cada participante debe registrarse con su propio UID.</li><li>Prohibido usar hacks, scripts o cualquier trampa.</li><li>Se debe respetar el horario establecido.</li><li>Las decisiones de los organizadores se comunicarán por el canal oficial.</li><li>Comparte capturas o pruebas cuando la organización las solicite.</li></ol></div>
+ <div class="card"><div class="emoji">🏆</div><h3>¿Listo para competir?</h3><p>Regístrate, juega limpio y registra tus resultados y espera la confirmación de los organizadores.</p><br><a class="btn" href="#inscripcion">QUIERO PARTICIPAR</a></div>
+</div></section>
+<section class="dark" id="inscripcion"><div class="wrap two">
+ <div><div class="kicker">Tu momento es ahora</div><h2>Inscríbete al torneo</h2><p style="color:var(--muted);line-height:1.7">Completa el formulario. Se abrirá WhatsApp con los datos listos para enviar a la organización.</p>
+ <div class="info-list"><div class="info"><b>👥 Equipo completo</b><span>Ten listo tu nombre y UID de jugador.</span></div><div class="info"><b>📲 Confirmación</b><span>La inscripción queda pendiente hasta que el organizador la confirme.</span></div></div></div>
+ <div class="card"><form id="signup">
+  <div class="field"><label for="team">Nombre del jugador</label><input id="team" required placeholder="Tu nick de Free Fire"></div>
+  <div class="field"><label for="captain">Nombre del participante</label><input id="captain" required placeholder="Tu nombre completo"></div>
+  <div class="field"><label for="uid">UID de Free Fire</label><input id="uid" required placeholder="Tu UID de jugador"></div>
+  <div class="field"><label for="players">Datos adicionales (opcional)</label><textarea id="players" rows="4" required placeholder="Ciudad o contacto (opcional)"></textarea></div>
+  <button class="btn" type="submit">ENVIAR INSCRIPCIÓN POR WHATSAPP</button>
+  <div class="notice">Configura el número de WhatsApp del organizador en el código antes de publicar la página. No se guardan datos en esta web.</div>
+ </form></div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 FF BATTLE ZONE · Torneo comunitario <a href="#" id="staffAccess" aria-label="Acceso de organizador" style="font-size:9px;color:#343744;margin-left:8px;letter-spacing:1px">· staff</a></span><span>Free Fire es una marca de sus respectivos propietarios. Esta página es un proyecto independiente.</span></div></footer>
+<script>
+const STORE='ffbz_scores_v2', SETTINGS='ffbz_settings_v1', PASS='ffbz_admin_pass';
+const $=id=>document.getElementById(id);
+const safe=(v)=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let scores=JSON.parse(localStorage.getItem(STORE)||'[]');
+let settings=JSON.parse(localStorage.getItem(SETTINGS)||'{}');
+const POINTS_PER_KILL=2;
+scores=scores.map(s=>({...s,kills:Number(s.kills)||0,total:(Number(s.kills)||0)*POINTS_PER_KILL}));
+function renderScores(){
+ const body=$('scoreRows'); scores.sort((a,b)=>b.total-a.total||a.player.localeCompare(b.player));
+ if(!scores.length){body.innerHTML='<tr><td colspan="5" style="padding:18px;color:var(--muted);text-align:center">Aún no hay puntajes publicados.</td></tr>';return;}
+ body.innerHTML=scores.map((s,i)=>`<tr style="border-bottom:1px solid var(--line)"><td style="padding:13px">${i+1}${i===0?' 🥇':i===1?' 🥈':i===2?' 🥉':''}</td><td>${safe(s.player)}</td><td>${safe(s.uid)}</td><td>${s.kills}</td><td style="color:var(--gold);font-weight:900">${s.total}</td></tr>`).join('');
+}
+function saveScores(){localStorage.setItem(STORE,JSON.stringify(scores));renderScores();}
+function showAdmin(){ $('adminLogin').style.display='none';$('adminArea').style.display='block';}
+// Acceso discreto: Ctrl + Shift + O. No aparece ningún enlace en la página.
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey && e.shiftKey && e.key.toLowerCase()==='o'){
+  e.preventDefault();
+  const panel=$('organizador');
+  panel.style.display='block';
+  panel.scrollIntoView({behavior:'smooth'});
+ }
+});
+$('loginForm').addEventListener('submit',e=>{e.preventDefault();const correct=localStorage.getItem(PASS)||'2008';if($('adminPassword').value===correct){showAdmin();$('loginMessage').textContent='';$('killValue').value=killValue;}else $('loginMessage').textContent='Contraseña incorrecta.';});
+$('scoreForm').addEventListener('submit',e=>{
+ e.preventDefault();const player=$('adminPlayer').value.trim(),uid=$('adminUid').value.trim(),kills=Number($('adminKills').value),placement=Number($('adminPlacement').value);
+ let found=scores.find(s=>s.uid===uid);if(!found){found={player,uid,kills:0,total:0};scores.push(found);}
+ found.player=player;found.kills+=kills;found.total=found.kills*POINTS_PER_KILL;
+ saveScores();e.target.reset();$('adminMessage').textContent='Kills guardadas: '+kills+'. Se sumaron automáticamente '+(kills*POINTS_PER_KILL)+' puntos.';
+});
+$('clearScores').addEventListener('click',()=>{if(confirm('¿Borrar todos los puntajes?')){scores=[];saveScores();$('adminMessage').textContent='Tabla borrada.';}});
+
+$('passwordForm').addEventListener('submit',e=>{e.preventDefault();localStorage.setItem(PASS,$('newPassword').value);e.target.reset();$('passwordMessage').textContent='Contraseña local cambiada.';});
+function applySettings(){
+ if(settings.name){document.title=settings.name+' | Torneo Free Fire';document.querySelector('.logo').innerHTML=safe(settings.name);}
+ if(settings.hero)document.querySelector('h1').textContent=settings.hero;
+ if(settings.desc)document.querySelector('.hero p').textContent=settings.desc;
+ const cards=document.querySelectorAll('#premios .card .prize');['prize1','prize2','prize3','prize4'].forEach((k,i)=>{if(settings[k])cards[i].textContent=settings[k];});
+ const detail=document.querySelectorAll('#detalles .card p');if(settings.date)detail[0].textContent=settings.date;if(settings.time)detail[1].textContent=settings.time;
+ if(settings.rules){document.querySelector('#reglas ol').innerHTML=settings.rules.split('\n').filter(Boolean).map(x=>'<li>'+safe(x)+'</li>').join('');}
+}
+$('siteSettings').addEventListener('submit',e=>{
+ e.preventDefault();settings={...settings,name:$('setName').value,hero:$('setHero').value,desc:$('setDesc').value,date:$('setDate').value||'Fecha por anunciar',time:$('setTime').value||'Hora por anunciar',prize1:$('setPrize1').value,prize2:$('setPrize2').value,prize3:$('setPrize3').value,prize4:$('setPrize4').value,phone:$('setPhone').value,rules:$('setRules').value};
+ localStorage.setItem(SETTINGS,JSON.stringify(settings));applySettings();$('siteMessage').textContent='Cambios guardados en este navegador.';
+});
+
+['name','hero','desc','date','time','prize1','prize2','prize3','prize4','phone','rules'].forEach(k=>{const map={name:'setName',hero:'setHero',desc:'setDesc',date:'setDate',time:'setTime',prize1:'setPrize1',prize2:'setPrize2',prize3:'setPrize3',prize4:'setPrize4',phone:'setPhone',rules:'setRules'};if(settings[k]!==undefined)$(map[k]).value=settings[k];});
+applySettings();renderScores();
+$('signup').addEventListener('submit',function(e){
+ e.preventDefault();const phone=(settings.phone||'51999999999').replace(/\D/g,'');
+ const msg=`¡Hola! Quiero inscribirme al torneo ${encodeURIComponent(settings.name||'FF BATTLE ZONE')}.%0ANick: ${encodeURIComponent($('team').value)}%0ANombre: ${encodeURIComponent($('captain').value)}%0AUID: ${encodeURIComponent($('uid').value)}%0ADato adicional: ${encodeURIComponent($('players').value)}`;
+ window.open(`https://wa.me/${phone}?text=${msg}`,'_blank');
+});
+</script>
+</body></html>
